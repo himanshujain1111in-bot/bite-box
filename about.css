@@ -1,0 +1,600 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ***************  Nav Bar  **************** */
+
+.nav-bar{
+    background-color:black;
+    width: 100%;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.nav-bar img{
+    height: 50px;
+    width: 145px;
+    margin-left: 60px;
+}
+
+.panel{
+    width: 520.7px;
+    height: 80px;
+    /* background-color: aquamarine; */
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly ;
+    margin-right: 60px;
+}
+
+.panel a{
+    text-decoration: none;
+    font-size: 15px;
+    font-family:"Poppins", sans-serif;
+    font-weight: 700;
+    color: white;
+}
+
+.cart > img{
+    height: 22px;
+    width: 22px;
+    margin-left: 0;
+}
+
+
+.cart-div{
+    width: 40px;
+    height: 40px;
+    display: flex;
+    position: relative;
+    /* background-color: aqua; */
+    align-items: center;
+    justify-content: center;
+}
+
+.cart-div span{
+    color: white;
+    font-family:"Poppins", sans-serif;
+    width: 15px;
+    height:15px;
+    background: rgb(255, 59, 48);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    margin-bottom: 25px;
+    margin-left: 25px;
+    font-size: 10px;
+    font-weight: 900;
+
+    position: absolute; 
+}
+
+
+
+.cart > img:hover{
+    height: 25px;
+    width: 25px;
+}
+
+.panel a:hover{
+    color: #ff6b00;
+}
+
+.nav-bar button{
+    width: 125px;
+    height: 40px;
+    border: 2px solid black;
+    background-color: #e5e5e5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    gap: 20px;
+}
+
+.panel button>.toggle-icon{
+    font-size: 18px;
+    color: #111111;
+    width: 27px;
+    height: 27px;
+    padding-top: 3px;
+    /* border: 2px solid red; */
+    border-radius: 50%;
+    background-color: white;
+    padding-bottom: 25px ;
+}
+
+.toggle-text{
+    color: #111111;
+    font-family:"Poppins", sans-serif;
+    font-size:14px;
+}
+
+.panel .about{
+    color: #ff6b00;
+}
+
+
+
+/* **************************** Hero Section ******************** */
+
+
+.hero{
+    background-image: url(images/about-hero.png);
+    width: 100%;
+    height: 45vh;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+#orange{
+    font-family: "Allura", cursive;
+    color: #ff6b00;
+    font-size: 62px;
+    font-weight: 400;
+}
+
+.hero{
+    color: white;
+    font-family: "poppins",sans-serif;
+}
+
+.hero h1{
+    font-family: "Montserrat", sans-serif;
+    font-size: 60px;
+    margin-top: 15px;
+    font-weight: 700;
+}
+
+.hero-content{
+    margin-left: 10%;
+    padding-top: 50px;
+    font-family: "poppins",sans-serif;
+    font-size: 25px;
+    line-height: 60px;
+}
+
+#line{
+    width: 50px;
+    height: 4px;
+    background-color: #ff6b00;
+    border-radius: 2px;
+}
+
+
+
+/* **************************** Our Story ********************** */
+
+.story-img{
+    width: 500px;
+    height: 400px;
+    background-image: url(images/restaurant.png);
+    background-size: contain;
+    border-radius: 20px;
+}
+
+.our-story{
+    width: 100%;
+    margin-top: 90px;
+    padding-left: 250px;
+    margin-bottom: 150px;
+    display: flex; 
+    gap: 50px;
+    align-items: center;
+}
+
+#color-1{
+    color: #ff6b35;
+    font-size: 30px;
+    font-weight: 800;
+    font-family: "Allura", cursive;
+}
+
+#span-1{
+    font-family: "Poppins",sans-serif;
+    font-size: 40px;
+    color: #222;
+    line-height: 58px;
+    margin: 8px 0 20px;
+    font-weight: 800;
+}
+
+#span-2{
+    color: #ff6b35;
+    font-family: "Allura", cursive;
+    font-size: 56px;
+    font-weight: 400;
+}
+
+#para{
+    color: #666;
+    font-size: 16px;
+    line-height: 30px;
+    margin-bottom: 20px; 
+    font-family:"Poppins",sans-serif;
+    font-weight: 500;
+    margin-top: 20px;
+}
+
+#icon{
+    width: 58px;
+    height: 58px;    
+    border-radius: 50%;
+    background: #fff2ea;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+#icon img{
+    width: 26px;
+    height: 26px;
+}
+
+.item{
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.info h4{
+    font-size: 15px;
+    font-weight: 800;
+    color: #222;
+    font-family: "Montserrat", sans-serif;
+}
+
+.info p{
+    font-size: 14px;
+    color: #555;
+    line-height: 20px;
+    font-family: "Poppins", sans-serif;
+
+}
+
+.qualities{
+    display: flex;
+    gap: 25px;
+}
+
+
+.part-1{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    /* border:2px solid black; */
+    padding: 30px 50px;
+    background-color: #FFF9F4;
+    border-left: 1px solid #ffd8bf;
+
+}
+
+#mission{
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #FFF1E6;
+}
+
+#mission img{
+    width: 45px;
+    height:45px;
+}
+
+.mission-content h1{
+    font-family: "Poppins", sans-serif;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+
+.mission-content p{
+    font-family: Poppins, sans-serif;
+    color: rgb(85, 85, 85);
+    font-size: 16px;
+    line-height: 28px;
+}
+
+.intent{
+    display: flex;
+    justify-content: center;
+}
+
+#vision{
+    border-left: 1px solid #ffd8bf;
+}
+
+#dart{
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+#vision{
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+/* ***************************** Chefs ************************** */
+
+.intro #meet{
+    display: block;
+    font-family: "Allura", cursive;
+    font-size: 44px;
+    color: #ff6b00;
+    margin-bottom: 5px;
+    font-weight: 400;
+    text-align: center;
+    margin-top: 80px;
+}
+
+.intro h1{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    text-align: center;
+
+}
+
+.intro h1 #span-3{
+    font-family: "Allura", cursive;
+    font-size: 44px;
+    color: #ff6b00;
+    margin-bottom: 5px;
+    font-weight: 400;
+}
+
+#card{
+    width: 300px;
+    height: 366px;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, .12);
+    border-radius: 20px;
+}
+
+#card img{
+    width: 100%;
+    height: 180px;
+    border-radius: 10px;
+}
+
+
+#card h3{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    margin-top: 15px;
+    margin-bottom: 5px;
+
+}
+
+#card h4{
+    color: #ff6b00;
+    font-family: "Poppins", sans-serif;
+    padding-bottom: 10px;
+    font-weight: 800;
+}
+
+#card p{
+    font-family: "Poppins",sans-serif;
+    text-align: center;
+    line-height: 25px;
+}
+
+.media{
+    width: 100%;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+
+.chefs{
+    display: flex;
+    gap: 35px;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+
+/* ************************* Black-Div ************************* */
+
+.div-1{
+    width: 280px;
+    height: 223px;
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    background-color: #000000;
+    border-right: 1px solid rgb(72, 64, 64);
+}
+
+.div-1 img{
+    width: 42px;
+    height: 42px;
+    
+}
+
+.div-1 h1{
+    font-family: "Montserrat", sans-serif;
+    font-weight: 700;
+    color: #FFFFFF;
+}
+
+.div-1 p{
+    font-size: 17px;
+    font-family:"Poppins",sans-serif;
+    color: #d0d0d0;
+}
+
+.black-div{
+    display: flex;
+    justify-content: center;
+    margin-top: 80px;
+}
+
+#b-1{
+    border-top-left-radius: 20px;
+    border-bottom-left-radius: 20px;
+}
+
+#b-2{
+    border-top-right-radius: 20px;
+    border-bottom-right-radius: 20px;
+}
+
+
+/* *************************** Footer ************************ */
+
+
+
+footer{
+    width: 100%;
+    height: 391.738px;
+    background: #111111;
+    color: #ffffff;
+    margin-top: 70px;
+
+}
+
+
+
+.partition-1{
+    width: 227.23px;
+    height: 215.74px;
+    border-right: 1px solid rgb(103, 95, 95);
+    /* background-color: rgb(160, 40, 211); */
+    padding: 0px 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+   
+}
+
+
+
+.partition-1 #foot-logo{
+    height: 50px;
+    width: 145px;
+    margin-right: 40px;
+}
+
+.partition-1 p{
+    font-size: 17px;
+    font-family: "Poppins", sans-serif;
+    color: #bdbdbd;
+    
+}
+
+.partition-1 h1{
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+#partition-container{
+    display: flex;
+    /* justify-content:space-evenly ; */
+    gap: 4%;
+    padding-top: 60px;
+    padding-left: 70px;
+}
+
+.social-media{
+    display: flex;
+    /* background-color: wheat; */
+    width: 100%;
+    justify-content: space-between;
+}
+
+.social-media img{
+    width: 34px;
+    height: 34px;
+}
+
+.partition{
+    width: 227.23px;
+    height: 215.74px;
+    border-right: 1px solid rgb(103, 95, 95);
+    /* background-color: rgb(160, 40, 211); */
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    justify-content: space-evenly;
+}
+
+.partition h1{
+    font-family: "Poppins", sans-serif;
+    font-size: 18px;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.partition p{
+    color: #d4d4d4;
+    font-size: 15px;
+    font-family: "Poppins", sans-serif;
+
+}
+
+#part a{
+    color: #d4d4d4;
+    text-decoration: none;
+    font-size: 15px;
+    font-family: "Poppins", sans-serif;
+}
+
+#part a:hover{
+    color: #f44336;
+}
+
+.payment img{
+    width: 55px;
+    height: 33.91px;
+}
+
+#pay{
+    border: none;
+    padding-bottom: 55px;
+}
+
+.partition p:hover {
+    color: #f44336;
+}
+
+
+
+#hr{
+    border: 0.9px solid rgb(93, 86, 86);
+}
+
+#rights{
+    text-align: center;
+    margin-top: 25px;
+    font-family: "Poppins", sans-serif;
+    color: #bdbdbd;
+    font-size: 15px;
+}
+
+#contact{
+    padding-bottom: 30px;
+}
